@@ -294,7 +294,7 @@ The two catalog requests are anonymous. The odds request uses your account’s c
 
 Odds include bookmaker verification metadata when supplied. Use `verified_at` for a source check and `line_changed_at` for a price change. A missing clock leaves that time unknown. `is_current` reports whether the source check was recent when the answer was built (within five seconds for most books), so `false` on a pre-game board does not by itself mean the price has changed. The time the client received the response is a separate observation.
 
-Use one private stdio process per account. The HTTP server omits this provider, including when the odds or all-provider preset is selected. The account is not free of conditions. The free plan is 1,000 credits a month at up to 60 requests per second, with no card; paid plans are on the pricing page. [ParlayAPI terms, section 4.1](https://parlay-api.com/terms), quoted as read on 2026-12-23:
+Use one private stdio process per account. The HTTP server omits this provider, including when the odds or all-provider preset is selected. The free plan has conditions. It gives 1,000 credits a month at up to 60 requests per second, with no card; paid plans are on the pricing page. [ParlayAPI terms, section 4.1](https://parlay-api.com/terms), quoted as read on 2026-12-23:
 
 > Free access is for personal evaluation and non-commercial research. Paid self-serve access also permits internal business analysis within the single customer legal entity. This grant does not include making Output or products derived from Output available to customers, clients, subscribers, or the public.
 
